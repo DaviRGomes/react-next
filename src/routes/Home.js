@@ -1,7 +1,6 @@
-import Header from './componentes/header';
-import Pesquisa from './componentes/pesquisa';
+import Pesquisa from '../componentes/pesquisa';
 import styled from 'styled-components';
-import UltimosLancamentos from './componentes/ultimosLancamentos';
+import UltimosLancamentos from '../componentes/ultimosLancamentos';
 
 const AppContainer = styled.div`
     width: 100vw;
@@ -13,14 +12,13 @@ const AppContainer = styled.div`
   }
 `
 
-function App() {
+function Home() {
   return (
     <AppContainer>
-      <Header/>
       <Pesquisa/>
       <UltimosLancamentos/>
     </AppContainer>
   );
 }
 
-export default App;
+export default Home;
